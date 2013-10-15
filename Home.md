@@ -1,0 +1,1 @@
+Welcome to the content-2012.mozillafestival.org wiki!
